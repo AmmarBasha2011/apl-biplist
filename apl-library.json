@@ -1,20 +1,20 @@
 {
-  "name": "biplist",
-  "package": "biplist",
-  "version": "1.0.0",
-  "title": "مكتبة biplist — مكتبة biplist للغة APL للغة APL",
-  "description": "مكتبة biplist للغة APL. كلمات عربية للغة APL تلف حزمة biplist.",
-  "entry": "biplist_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "biplist"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "biplist"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-biplist"
+ "name": "biplist",
+ "package": "biplist",
+ "version": "1.0.0",
+ "title": "مكتبة biplist للغة APL",
+ "description": "مكتبة biplist للغة APL. كلمات عربية للغة APL تلف حزمة biplist.",
+ "entry": "biplist_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "biplist"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "biplist"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-biplist"
 }
