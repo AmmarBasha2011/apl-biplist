@@ -3,7 +3,7 @@
  "package": "biplist",
  "version": "1.0.0",
  "title": "مكتبة biplist للغة APL",
- "description": "مكتبة biplist للغة APL. كلمات عربية للغة APL تلف حزمة biplist.",
+ "description": "قراءة ملفات plist الثنائية وكتابتها بأسماء عربية: من ملف أو نص وإليه.",
  "entry": "biplist_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
